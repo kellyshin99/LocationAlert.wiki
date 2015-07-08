@@ -1,5 +1,5 @@
 # Objective 
-Location Alert is an app that automatically sends an text (or call?) to certain (group of) people once you reach a set location. 
+Location Alert is an app that automatically sends an text to certain (group of) people once you reach a set location. 
 
 # Audience 
 The audience can range anywhere from parents who want to know when their children reach their destination safely to friends to want to know when they reach their meeting place. They will use the app when going somewhere. 
@@ -17,6 +17,11 @@ Location Alert and Location Alerts are very similar.
 2. There is a 'back' and 'ok' button at the top of the screen. Underneath, there is a list of your contacts and a search bar for you to search your contacts. Selected contacts will appear in a text field above contacts. You may also manually type in phone numbers. 
 3. The top of the screen will display destination and contacts you are sending your text to. Underneath, there will be a map showing your current location (if you have wifi). When you reach your destination, a popup will alert you that you have reached your destination and whether or not the text was successfully sent. 
 ## View/View Controllers/Classes
+-Set Destination VC  
+-Select Contacts VC  
+-Display VC  
+-popup?
+
 ## Data Models
 
 # MVP Milestones
