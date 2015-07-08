@@ -27,13 +27,13 @@ Location Alert and Location Alerts are very similar.
 -build in Xcode (write code)  
 -add external services (maps and contacts)  
 ## Week 5
--continue building in Xcode
--finish mvp by the end of this week
+-continue building in Xcode  
+-finish mvp by the end of this week  
 ## Week 6
--test app with users
--iterate based on their feedback
+-test app with users  
+-iterate based on their feedback  
 ## Week 7
--finish iterating based on feedback
--polish for app store
+-finish iterating based on feedback  
+-polish for app store  
 ## Week 8
 -release
