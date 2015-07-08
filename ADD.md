@@ -5,6 +5,8 @@ Location Alert is an app that automatically sends an text (or call?) to certain 
 The audience can range anywhere from parents who want to know when their children reach their destination safely to friends to want to know when they reach their meeting place. They will use the app when going somewhere. 
 
 # Experience
+Audience will choose to open this app because they need to let someone know when they reach their destination. When it is open, they will set a destination and choose who to text when they reach that destination. This app allows them to not worry about forgetting to tell someone they got to their destination safely. They should feel like they got another thing to worry about off their back. 
+Location Alert and Location Alerts are very similar. 
 
 # Technical
 ## External Services
