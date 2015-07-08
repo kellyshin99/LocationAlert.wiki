@@ -21,11 +21,11 @@ Location Alert and Location Alerts are very similar.
 
 # MVP Milestones
 ## Week 3
--design app in Sketch (design UI)
--talk to instructor about idea/building
+-design app in Sketch (design UI)  
+-talk to instructor about idea/building  
 ## Week 4
--build in Xcode (write code)
--add external services (maps and contacts)
+-build in Xcode (write code)  
+-add external services (maps and contacts)  
 ## Week 5
 -continue building in Xcode
 -finish mvp by the end of this week
