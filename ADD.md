@@ -16,7 +16,7 @@ Location Alert and Location Alerts are very similar.
 ## Screens
 1. First screen: there will be a text field for you to set the location you are going to. There will be a map under the text field to show your destination. An 'ok' button will take you to the next screen. 
 2. There is a 'back' and 'ok' button at the top of the screen. Underneath, there is a space that lists the contacts you choose. Underneath that, there is a list of your contacts with a plus symbol next to each one. You can either press the plus button or type in a phone number directly. Selected contacts will appear in a text field above contacts.  
-3. The top of the screen will display destination and contacts you are sending your text to. Underneath, there will be a map showing your current location (if you have wifi). When you reach your destination, a popup will alert you that you have reached your destination and whether or not the text was successfully sent.
+3. The top of the screen will display destination and contacts you are sending your text to. There is also a cancel button above that which will show a popup checking to make sure you want to cancel. Underneath, there will be a map showing your current location (if you have wifi). When you reach your destination, a popup will alert you that you have reached your destination and whether or not the text was successfully sent.
 
 ## View/View Controllers/Classes  
 -Set Destination VC  
