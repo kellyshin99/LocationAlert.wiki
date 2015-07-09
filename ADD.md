@@ -1,5 +1,5 @@
 # Objective 
-Location Alert is an app that automatically sends an text to certain (group of) people once you reach a set location. 
+Location Alert is an app that automatically sends a text to certain (group of) people once you reach a set location. 
 
 # Audience 
 The audience will range anywhere from parents who want to know when their children reach their destination safely (or children need to text mom when they reach their destination) to someone who wants to know when their friends reach their meeting place. They will use the app when going somewhere. 
