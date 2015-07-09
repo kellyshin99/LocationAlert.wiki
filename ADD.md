@@ -13,7 +13,7 @@ Location Alert and Location Alerts are very similar.
 -maps  
 -contacts  
 -geolocation API  
--messages (sms)  
+-messages (SMS)  
 ## Screens
 1. Set location. Map feature showing current location and destination. 
 2. Contacts list to choose who to send text to.  
