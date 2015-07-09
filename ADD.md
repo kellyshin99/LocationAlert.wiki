@@ -20,9 +20,9 @@ Location Alert and Location Alerts are very similar.
 ## View/View Controllers/Classes
 -Set Destination VC  
 -Select Contacts VC  
--Display VC  
--popup?
-
+-Display View(show destination and contacts)  
+-popup?  
+-classes: Location, Contacts
 ## Data Models
 
 # MVP Milestones
