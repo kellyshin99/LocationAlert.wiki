@@ -10,8 +10,9 @@ Location Alert and Location Alerts are very similar.
 
 # Technical
 ## External Services
-* maps
-* contacts
+-maps  
+-contacts  
+-geolocation API  
 ## Screens
 1. First screen: there will be a text field for you to set the location you are going to. There will be a map under the text field to show your destination. An 'ok' button will take you to the next screen. 
 2. There is a 'back' and 'ok' button at the top of the screen. Underneath, there is a list of your contacts and a search bar for you to search your contacts. Selected contacts will appear in a text field above contacts. You may also manually type in phone numbers. 
