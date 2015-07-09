@@ -28,7 +28,7 @@ Location Alert and Location Alerts are very similar.
 ## Data Models  
 -Location: address  
 -Contacts: name, phone number  
--Alert: fromContact, toContact, name (of both contacts), phone number, address  
+-Message: fromContact, toContact, name (of both contacts), phone number, address  
 
 # MVP Milestones
 ## Week 3 
