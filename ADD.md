@@ -26,8 +26,6 @@ Location Alert and Location Alerts are very similar.
 -popup?  
 -classes: Location, Contacts
 ## Data Models  
--Location: address  
--Contacts: name, phone number  
 -Message: fromContact, toContact, Location  
 
 # MVP Milestones
