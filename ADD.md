@@ -32,7 +32,8 @@ Location Alerts and Here-N-There are very similar.
 -paper prototyping  
 ## Week 4
 -design app in Sketch (design UI)  
--build in Xcode (write code)  
+-implement map feature (write code)  
+-contacts api  
 ## Week 5
 -continue building in Xcode  
 -add external services (maps and contacts)  
