@@ -1,12 +1,12 @@
 # Objective 
-Location Alert is an app that automatically sends a text to certain people once you reach a set location. 
+Location Alert is an app that automatically sends a text to a certain person once you reach a set location. 
 
 # Audience 
-The audience will range anywhere from parents who want to know when their children reach their destination safely (or children need to text mom when they reach their destination) to someone who wants to know when their friends reach their meeting place. They will use the app when going somewhere. 
+The audience will range anywhere from children who need to text their mom when they reach their destination to someone who wants to know when their friends reach their meeting place. They will use the app when going to a specific location and want to let others know when they get there. 
 
 # Experience
-Audience will choose to open this app because they need to let someone know when they reach their destination. When it is open, they will set a destination and choose who to text when they reach that destination. This app allows them to not worry about forgetting to tell someone they got to their destination safely. They should feel like they got another thing to worry about off their back. 
-Location Alert and Location Alerts are very similar. 
+Audience will choose to open this app because they need to let someone know when they reach their destination but often forget. When it is open, they will set a destination and choose who to text when they reach that destination. This app allows them to not worry about forgetting to tell someone they get to their destination safely. They should feel like they got another thing to worry about off their back. 
+Location Alerts and Here-N-There are very similar. 
 
 # Technical
 ## External Services
@@ -23,8 +23,7 @@ Location Alert and Location Alerts are very similar.
 -Set Destination VC  
 -Select Contacts VC  
 -Display View(show destination and contacts)  
--popup?  
--classes: Location, Contacts
+-classes: Location, Contacts, Message 
 ## Data Models  
 -Message: fromContact, toContact, Location  
 
