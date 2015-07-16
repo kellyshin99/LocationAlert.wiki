@@ -36,13 +36,15 @@ Location Alerts and Here-N-There are very similar.
 -contacts api  
 ## Week 5
 -continue building in Xcode  
--add external services (maps and contacts)  
--finish mvp by the end of this week  
+-implement contacts  
+-begin implementing message api  
 ## Week 6
+-finish mvp by this week  
 -test app with users  
 -iterate based on their feedback  
 ## Week 7
 -finish iterating based on feedback  
 -polish for app store  
+-ship  
 ## Week 8
--release
+-ship
